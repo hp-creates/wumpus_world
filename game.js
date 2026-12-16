@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
         isGameOver = false;
         wumpusAlive = true;
         shootMode = false;
-        goldPoints = 3 * gridSize;
+        goldPoints = gridSize * gridSize;
         shootToggleBtn.textContent = "Toggle Shoot Mode (Off)";
         shootToggleBtn.classList.remove('active');
         messageEl.textContent = "New Game Started!";
